@@ -1,0 +1,14 @@
+C:/Interfacing/workspace/Lab4_I2C/Drivers/CMSIS/Include/core_cm4.h:1855:22:__NVIC_SetPriority	2
+C:/Interfacing/workspace/Lab4_I2C/Drivers/CMSIS/Include/core_cm4.h:2063:26:SysTick_Config	2
+../Core/Src/board.c:12:42:fpu_enable	1
+../Core/Src/board.c:21:6:clock_init	3
+../Core/Src/board.c:30:6:systick_init	1
+../Core/Src/board.c:35:6:SysTick_Handler	1
+../Core/Src/board.c:40:10:millis	1
+../Core/Src/board.c:45:6:delay_ms	2
+../Core/Src/board.c:51:6:irq_lock	1
+../Core/Src/board.c:52:6:irq_unlock	1
+../Core/Src/board.c:54:6:led_init	1
+../Core/Src/board.c:64:6:led_set	5
+../Core/Src/board.c:73:6:led_get	3
+../Core/Src/board.c:80:6:led_toggle	1

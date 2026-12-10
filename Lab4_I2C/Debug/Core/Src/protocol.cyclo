@@ -1,0 +1,3 @@
+../Core/Src/protocol.c:7:9:proto_checksum	2
+../Core/Src/protocol.c:16:13:proto_cmd_name	6
+../Core/Src/protocol.c:28:13:proto_status_name	10

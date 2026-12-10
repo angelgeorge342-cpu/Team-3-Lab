@@ -1,0 +1,9 @@
+../Core/Src/responder.c:55:13:set_reply	24	static
+../Core/Src/responder.c:64:13:push_event	32	static
+../Core/Src/responder.c:77:16:execute	48	static
+../Core/Src/responder.c:129:6:responder_on_write	40	static
+../Core/Src/responder.c:165:10:responder_on_read_start	24	static
+../Core/Src/responder.c:177:6:responder_on_read_done	4	static
+../Core/Src/responder.c:190:6:responder_set_accel	24	static
+../Core/Src/responder.c:198:13:print_event	56	static
+../Core/Src/responder.c:252:6:responder_poll	16	static

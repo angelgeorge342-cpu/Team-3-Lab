@@ -1,0 +1,13 @@
+C:/Interfacing/workspace/Lab4_I2C/Drivers/CMSIS/Include/core_cm4.h:1725:22:__NVIC_EnableIRQ	2
+C:/Interfacing/workspace/Lab4_I2C/Drivers/CMSIS/Include/core_cm4.h:1855:22:__NVIC_SetPriority	2
+../Core/Src/i2c_link.c:22:13:link_clock_and_reset	1
+../Core/Src/i2c_link.c:31:13:link_pins_af	1
+../Core/Src/i2c_link.c:43:13:short_delay	2
+../Core/Src/i2c_link.c:51:13:link_bus_recover	3
+../Core/Src/i2c_link.c:73:6:i2c_link_master_init	1
+../Core/Src/i2c_link.c:84:13:wait_flag	6
+../Core/Src/i2c_link.c:105:6:i2c_link_write	6
+../Core/Src/i2c_link.c:119:6:i2c_link_read	6
+../Core/Src/i2c_link.c:146:6:i2c_link_slave_init	1
+../Core/Src/i2c_link.c:173:6:I2C1_EV_IRQHandler	13
+../Core/Src/i2c_link.c:216:6:I2C1_ER_IRQHandler	1

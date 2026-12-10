@@ -1,0 +1,5 @@
+../Core/Src/term.c:8:6:term_puts	1
+../Core/Src/term.c:13:6:term_hex8	1
+../Core/Src/term.c:20:6:term_dec	2
+../Core/Src/term.c:29:6:term_milli	3
+../Core/Src/term.c:41:6:term_bytes	4

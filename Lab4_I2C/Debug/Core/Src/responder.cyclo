@@ -1,0 +1,9 @@
+../Core/Src/responder.c:55:13:set_reply	2
+../Core/Src/responder.c:64:13:push_event	4
+../Core/Src/responder.c:77:16:execute	20
+../Core/Src/responder.c:129:6:responder_on_write	6
+../Core/Src/responder.c:165:10:responder_on_read_start	5
+../Core/Src/responder.c:177:6:responder_on_read_done	4
+../Core/Src/responder.c:190:6:responder_set_accel	2
+../Core/Src/responder.c:198:13:print_event	15
+../Core/Src/responder.c:252:6:responder_poll	8

@@ -1,0 +1,10 @@
+C:/Interfacing/workspace/Lab4_I2C/Drivers/CMSIS/Include/core_cm4.h:1725:22:__NVIC_EnableIRQ	2
+C:/Interfacing/workspace/Lab4_I2C/Drivers/CMSIS/Include/core_cm4.h:1816:22:__NVIC_ClearPendingIRQ	2
+C:/Interfacing/workspace/Lab4_I2C/Drivers/CMSIS/Include/core_cm4.h:1855:22:__NVIC_SetPriority	2
+../Core/Src/uart.c:34:6:uart_init	2
+../Core/Src/uart.c:83:6:USART1_IRQHandler	10
+../Core/Src/uart.c:124:6:uart_read_byte	2
+../Core/Src/uart.c:134:6:uart_write_byte	2
+../Core/Src/uart.c:151:6:uart_write_str	2
+../Core/Src/uart.c:158:6:uart_write_uint	3
+../Core/Src/uart.c:173:30:uart_get_stats	1
